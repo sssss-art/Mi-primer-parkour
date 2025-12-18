@@ -1,0 +1,333 @@
+{ "cat":"", "pid":12345, "tid":0, "ts":0, "ph":"M", "name":"process_name", "args": { "name":"bee_backend" } }
+,{ "pid":12345, "tid":0, "ts":1761450388757767, "dur":20623, "ph":"X", "name": "DriverInitData",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1761450388778465, "dur":760, "ph":"X", "name": "BuildQueueInit",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1761450388779962, "dur":51, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles BUILDS/mi proyecto_Data/Managed/UnityEngine.AccessibilityModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1761450388780036, "dur":59, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles BUILDS/mi proyecto_Data/Managed/UnityEngine.AnimationModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1761450388779260, "dur":3639, "ph":"X", "name": "EnqueueRequestedNodes",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1761450388782900, "dur":1086265, "ph":"X", "name": "WaitForBuildFinished", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1761450389869166, "dur":211, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1761450389869377, "dur":60, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1761450389869575, "dur":1444, "ph":"X", "name": "Tundra",  "args": { "detail":"Write AllBuiltNodes" }}
+,{ "pid":12345, "tid":1, "ts":1761450388779534, "dur":3374, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1761450388782912, "dur":3525, "ph":"X", "name": "CheckDagSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1761450388788244, "dur":1513, "ph":"X", "name": "WriteText",  "args": { "detail":"Library/Bee/artifacts/csharpactions/boot.config_tyr4.info" }}
+,{ "pid":12345, "tid":1, "ts":1761450388789762, "dur":80, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\PlayerDataCache\\Win64\\Data\\boot.config" }}
+,{ "pid":12345, "tid":1, "ts":1761450388789852, "dur":9819, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\PlayerDataCache\\Win64\\Data\\RuntimeInitializeOnLoads.json" }}
+,{ "pid":12345, "tid":1, "ts":1761450388799673, "dur":90, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\PlayerDataCache\\Win64\\Data\\ScriptingAssemblies.json" }}
+,{ "pid":12345, "tid":1, "ts":1761450388799873, "dur":155, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\mono\\Managed\\UnityEngine.NVIDIAModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450388800220, "dur":99, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\andres\\mi proyecto\\Library\\Bee\\PlayerScriptAssemblies\\Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450388800321, "dur":160, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\andres\\mi proyecto\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450388800482, "dur":284, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\andres\\mi proyecto\\Library\\Bee\\PlayerScriptAssemblies\\UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450388800767, "dur":378, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\andres\\mi proyecto\\Library\\Bee\\PlayerScriptAssemblies\\Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450388801146, "dur":589, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\andres\\mi proyecto\\Library\\Bee\\PlayerScriptAssemblies\\Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450388801736, "dur":89, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\andres\\mi proyecto\\Library\\Bee\\PlayerScriptAssemblies\\Unity.VisualScripting.State.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450388801826, "dur":404, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\andres\\mi proyecto\\Library\\Bee\\PlayerScriptAssemblies\\Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450388802232, "dur":171, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\andres\\mi proyecto\\Library\\PackageCache\\com.unity.visualscripting@1.9.4\\Runtime\\VisualScripting.Flow\\Dependencies\\NCalc\\Unity.VisualScripting.Antlr3.Runtime.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450388802405, "dur":119, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\Facades\\netstandard.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450388802526, "dur":273, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\Mono.Security.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450388802800, "dur":313, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.ComponentModel.Composition.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450388803114, "dur":169, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Configuration.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450388803284, "dur":991, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Core.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450388804277, "dur":91, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Data.DataSetExtensions.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450388804369, "dur":1900, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Data.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450388806271, "dur":546, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Drawing.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450388806818, "dur":113, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.EnterpriseServices.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450388806932, "dur":261, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.IO.Compression.FileSystem.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450388807195, "dur":214, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.IO.Compression.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450388807410, "dur":184, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Net.Http.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450388807595, "dur":153, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Numerics.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450388807750, "dur":951, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Runtime.Serialization.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450388808702, "dur":109, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Security.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450388808818, "dur":3711, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Xml.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450388812536, "dur":170, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\Playerc61c018d-inputdata.json" }}
+,{ "pid":12345, "tid":1, "ts":1761450388812748, "dur":84492, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\Bee.BuildTools.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450388897247, "dur":561, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\Bee.Core.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450388897811, "dur":131287, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\Bee.CSharpSupport.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450389029101, "dur":609, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\Bee.DotNet.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450389029711, "dur":170, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\Bee.NativeProgramSupport.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450389029882, "dur":383, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\Bee.Stevedore.Program.exe" }}
+,{ "pid":12345, "tid":1, "ts":1761450389030267, "dur":271, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\Bee.TinyProfiler2.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450389030539, "dur":55467, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\Bee.Toolchain.GNU.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450389086008, "dur":30862, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\Bee.Toolchain.LLVM.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450389116872, "dur":94631, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\Bee.Toolchain.VisualStudio.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450389211505, "dur":74969, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\Bee.Toolchain.Xcode.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450389286476, "dur":533, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\Bee.Tools.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450389287011, "dur":522, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\Bee.TundraBackend.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450389287535, "dur":76, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\Bee.VisualStudioSolution.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450389287612, "dur":282, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\BeeBuildProgramCommon.Data.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450389287895, "dur":193, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\BeeBuildProgramCommon.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450389288089, "dur":678, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\BeeLocalCacheTool.exe" }}
+,{ "pid":12345, "tid":1, "ts":1761450389288769, "dur":5028, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\Newtonsoft.Json.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450389293798, "dur":487, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\NiceIO.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450389294286, "dur":67, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\PlayerBuildProgramLibrary.Data.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450389294353, "dur":85, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\PlayerBuildProgramLibrary.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450389294439, "dur":244, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\ScriptCompilationBuildProgram.Data.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450389294684, "dur":429, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\ScriptCompilationBuildProgram.exe" }}
+,{ "pid":12345, "tid":1, "ts":1761450389295113, "dur":100955, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\SharpYaml.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450389396071, "dur":30188, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\Unity.Api.Attributes.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450389426261, "dur":67673, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\Unity.Cecil.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450389493937, "dur":59196, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\Unity.Cecil.Mdb.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450389553136, "dur":36629, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\Unity.Cecil.Pdb.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450389589767, "dur":67638, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\Unity.Cecil.Rocks.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450389657408, "dur":78, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\Unity.IL2CPP.Api.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450389657487, "dur":91, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\Unity.IL2CPP.Bee.BuildLogic.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450389657579, "dur":57, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\Unity.IL2CPP.Bee.IL2CPPExeCompileCppBuildProgram.Data.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450389657637, "dur":57, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\Unity.Linker.Api.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450389657699, "dur":88808, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\Tools\\BuildPipeline\\Unity.Options.dll" }}
+,{ "pid":12345, "tid":1, "ts":1761450388789760, "dur":956749, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"AddBootConfigGUID Library/Bee/artifacts/WinPlayerBuildProgram/boot.config" }}
+,{ "pid":12345, "tid":1, "ts":1761450389746515, "dur":66, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1761450389746676, "dur":118385, "ph":"X", "name": "AddBootConfigGUID",  "args": { "detail":"Library/Bee/artifacts/WinPlayerBuildProgram/boot.config" }}
+,{ "pid":12345, "tid":1, "ts":1761450389867838, "dur":71, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\boot.config" }}
+,{ "pid":12345, "tid":1, "ts":1761450389867838, "dur":71, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles BUILDS/mi proyecto_Data/boot.config" }}
+,{ "pid":12345, "tid":1, "ts":1761450389867923, "dur":1177, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/boot.config" }}
+,{ "pid":12345, "tid":2, "ts":1761450388779563, "dur":3363, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1761450388782931, "dur":584, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1761450388783515, "dur":2973, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1761450388786488, "dur":556, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles BUILDS/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":2, "ts":1761450388802803, "dur":2361, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":2, "ts":1761450388805204, "dur":3805, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Xml.dll" }}
+,{ "pid":12345, "tid":2, "ts":1761450388805203, "dur":3808, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles BUILDS/mi proyecto_Data/Managed/System.Xml.dll" }}
+,{ "pid":12345, "tid":2, "ts":1761450388809024, "dur":4705, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/System.Xml.dll" }}
+,{ "pid":12345, "tid":2, "ts":1761450388821788, "dur":135, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1761450388813778, "dur":8154, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/System.Data.dll" }}
+,{ "pid":12345, "tid":2, "ts":1761450388822135, "dur":5687, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":2, "ts":1761450388827870, "dur":8578, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1761450388836513, "dur":5321, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.TLSModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1761450388841912, "dur":6099, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.Physics2DModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1761450388848056, "dur":7427, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.GameCenterModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1761450388855535, "dur":14539, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.AnimationModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1761450388870161, "dur":6019, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/globalgamemanagers.assets" }}
+,{ "pid":12345, "tid":2, "ts":1761450388876207, "dur":993037, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1761450388779550, "dur":3367, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1761450388782922, "dur":564, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1761450388783486, "dur":2994, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1761450388786481, "dur":857, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles BUILDS/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":3, "ts":1761450388814557, "dur":3155, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":3, "ts":1761450388817784, "dur":8962, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":3, "ts":1761450388826803, "dur":6071, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1761450388832927, "dur":8091, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.TilemapModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1761450388841067, "dur":5338, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.SharedInternalsModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1761450388846616, "dur":6816, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.IMGUIModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1761450388853476, "dur":10837, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.ClothModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1761450388864416, "dur":6201, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/RuntimeInitializeOnLoads.json" }}
+,{ "pid":12345, "tid":3, "ts":1761450388870653, "dur":998506, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1761450388779595, "dur":3345, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1761450388782947, "dur":616, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1761450388783563, "dur":2901, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1761450388786517, "dur":17213, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\4.0\\web.config" }}
+,{ "pid":12345, "tid":4, "ts":1761450388786465, "dur":17267, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles BUILDS/MonoBleedingEdge/etc/mono/4.0/web.config" }}
+,{ "pid":12345, "tid":4, "ts":1761450388803746, "dur":2383, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/MonoBleedingEdge/etc/mono/4.0/web.config" }}
+,{ "pid":12345, "tid":4, "ts":1761450388806166, "dur":109, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Transactions.dll" }}
+,{ "pid":12345, "tid":4, "ts":1761450388806164, "dur":113, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles BUILDS/mi proyecto_Data/Managed/System.Transactions.dll" }}
+,{ "pid":12345, "tid":4, "ts":1761450388806328, "dur":1226, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/System.Transactions.dll" }}
+,{ "pid":12345, "tid":4, "ts":1761450388807584, "dur":383, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Security.dll" }}
+,{ "pid":12345, "tid":4, "ts":1761450388807583, "dur":426, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles BUILDS/mi proyecto_Data/Managed/System.Security.dll" }}
+,{ "pid":12345, "tid":4, "ts":1761450388808023, "dur":11550, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/System.Security.dll" }}
+,{ "pid":12345, "tid":4, "ts":1761450388819637, "dur":4286, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/Unity.VisualScripting.State.dll" }}
+,{ "pid":12345, "tid":4, "ts":1761450388823964, "dur":5821, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.VirtualTexturingModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1761450388829834, "dur":5491, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.UnityConnectModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1761450388835368, "dur":7508, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.TerrainModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1761450388842917, "dur":6363, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.PerformanceReportingModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1761450388849341, "dur":6735, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.GIModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1761450388856243, "dur":10177, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.ARModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1761450388866533, "dur":7866, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/level1.resS" }}
+,{ "pid":12345, "tid":4, "ts":1761450388874429, "dur":994835, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1761450388779629, "dur":3323, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1761450388782958, "dur":650, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1761450388783608, "dur":2838, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1761450388786453, "dur":416, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles BUILDS/MonoBleedingEdge/etc/mono/config" }}
+,{ "pid":12345, "tid":5, "ts":1761450388789489, "dur":3698, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/MonoBleedingEdge/etc/mono/config" }}
+,{ "pid":12345, "tid":5, "ts":1761450388793220, "dur":291, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles BUILDS/MonoBleedingEdge/etc/mono/2.0/settings.map" }}
+,{ "pid":12345, "tid":5, "ts":1761450388794103, "dur":1357, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/MonoBleedingEdge/etc/mono/2.0/settings.map" }}
+,{ "pid":12345, "tid":5, "ts":1761450388795489, "dur":191, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles BUILDS/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":5, "ts":1761450388795729, "dur":2461, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":5, "ts":1761450388798226, "dur":345, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles BUILDS/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":5, "ts":1761450388798819, "dur":1820, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":5, "ts":1761450388800679, "dur":9021, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\EmbedRuntime\\MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":5, "ts":1761450388800678, "dur":9023, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles BUILDS/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":5, "ts":1761450388809965, "dur":2220, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":5, "ts":1761450388812243, "dur":4153, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/System.EnterpriseServices.dll" }}
+,{ "pid":12345, "tid":5, "ts":1761450388816577, "dur":8644, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/netstandard.dll" }}
+,{ "pid":12345, "tid":5, "ts":1761450388825279, "dur":6733, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.VehiclesModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1761450388832114, "dur":9304, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.UIElementsModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1761450388841460, "dur":5364, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.ScreenCaptureModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1761450388846886, "dur":8289, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.HotReloadModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1761450388855223, "dur":7462, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.AssetBundleModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1761450388862744, "dur":10474, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/sharedassets0.assets" }}
+,{ "pid":12345, "tid":5, "ts":1761450388873247, "dur":996049, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1761450388779663, "dur":3299, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1761450388782969, "dur":582, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1761450388783551, "dur":2907, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1761450388786459, "dur":769, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles BUILDS/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":6, "ts":1761450388814084, "dur":3543, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":6, "ts":1761450388817717, "dur":6158, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/Unity.VisualScripting.Antlr3.Runtime.dll" }}
+,{ "pid":12345, "tid":6, "ts":1761450388823923, "dur":5805, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.WindModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1761450388829781, "dur":5460, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.UnityCurlModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1761450388835289, "dur":5634, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.TerrainPhysicsModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1761450388841075, "dur":4059, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.SpriteMaskModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1761450388845184, "dur":7427, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.InputModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1761450388852853, "dur":5154, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.ClusterRendererModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1761450388858055, "dur":11192, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.AIModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1761450388869295, "dur":7134, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/level0" }}
+,{ "pid":12345, "tid":6, "ts":1761450388876458, "dur":992775, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1761450388779692, "dur":3283, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1761450388782982, "dur":561, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1761450388783544, "dur":2906, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1761450388786452, "dur":414, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles BUILDS/MonoBleedingEdge/etc/mono/browscap.ini" }}
+,{ "pid":12345, "tid":7, "ts":1761450388789498, "dur":4631, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/MonoBleedingEdge/etc/mono/browscap.ini" }}
+,{ "pid":12345, "tid":7, "ts":1761450388794167, "dur":14418, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\2.0\\machine.config" }}
+,{ "pid":12345, "tid":7, "ts":1761450388794165, "dur":14424, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles BUILDS/MonoBleedingEdge/etc/mono/2.0/machine.config" }}
+,{ "pid":12345, "tid":7, "ts":1761450388808608, "dur":1772, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/MonoBleedingEdge/etc/mono/2.0/machine.config" }}
+,{ "pid":12345, "tid":7, "ts":1761450388810451, "dur":3679, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/System.IO.Compression.dll" }}
+,{ "pid":12345, "tid":7, "ts":1761450388814179, "dur":6952, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/System.Core.dll" }}
+,{ "pid":12345, "tid":7, "ts":1761450388821179, "dur":4370, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":7, "ts":1761450388825601, "dur":6386, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.VFXModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1761450388832060, "dur":9441, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.UIModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1761450388841545, "dur":5669, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.PropertiesModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1761450388847255, "dur":8437, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.GridModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1761450388855734, "dur":12997, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.AccessibilityModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1761450388868789, "dur":9123, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/level0.resS" }}
+,{ "pid":12345, "tid":7, "ts":1761450388877944, "dur":991273, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1761450388779731, "dur":3304, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1761450388783042, "dur":552, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1761450388783594, "dur":2861, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1761450388786456, "dur":452, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles BUILDS/MonoBleedingEdge/etc/mono/4.5/settings.map" }}
+,{ "pid":12345, "tid":8, "ts":1761450388800366, "dur":2918, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/MonoBleedingEdge/etc/mono/4.5/settings.map" }}
+,{ "pid":12345, "tid":8, "ts":1761450388803326, "dur":74619, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Temp\\StagingArea\\WindowsPlayer.exe" }}
+,{ "pid":12345, "tid":8, "ts":1761450388803325, "dur":74621, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles BUILDS/mi proyecto.exe" }}
+,{ "pid":12345, "tid":8, "ts":1761450388877961, "dur":1411, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto.exe" }}
+,{ "pid":12345, "tid":8, "ts":1761450388879403, "dur":989773, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1761450388779757, "dur":3288, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1761450388783051, "dur":339, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1761450388783390, "dur":3078, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1761450388786474, "dur":701, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles BUILDS/MonoBleedingEdge/etc/mono/4.0/settings.map" }}
+,{ "pid":12345, "tid":9, "ts":1761450388813292, "dur":2383, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/MonoBleedingEdge/etc/mono/4.0/settings.map" }}
+,{ "pid":12345, "tid":9, "ts":1761450388815743, "dur":6031, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/System.ComponentModel.Composition.dll" }}
+,{ "pid":12345, "tid":9, "ts":1761450388821862, "dur":74, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1761450388821938, "dur":4927, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":9, "ts":1761450388826916, "dur":5084, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.UnityWebRequestModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1761450388832045, "dur":7819, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.UmbraModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1761450388840054, "dur":4254, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.SpriteShapeModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1761450388844345, "dur":5147, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.NVIDIAModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1761450388849536, "dur":8483, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.DirectorModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1761450388858058, "dur":100669, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\UnityPlayer.dll" }}
+,{ "pid":12345, "tid":9, "ts":1761450388858057, "dur":100672, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles BUILDS/UnityPlayer.dll" }}
+,{ "pid":12345, "tid":9, "ts":1761450388958749, "dur":10429, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/UnityPlayer.dll" }}
+,{ "pid":12345, "tid":9, "ts":1761450388969215, "dur":899951, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1761450388779811, "dur":3247, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1761450388783058, "dur":3385, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1761450388786477, "dur":11379, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":10, "ts":1761450388786452, "dur":11407, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles BUILDS/UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":10, "ts":1761450388797879, "dur":3134, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":10, "ts":1761450388801046, "dur":53815, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\EmbedRuntime\\mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":10, "ts":1761450388801043, "dur":53820, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles BUILDS/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":10, "ts":1761450388862184, "dur":8757, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":10, "ts":1761450388870991, "dur":998297, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1761450388779850, "dur":3221, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1761450388783072, "dur":3373, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1761450388786485, "dur":51274, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\mconfig\\config.xml" }}
+,{ "pid":12345, "tid":11, "ts":1761450388786453, "dur":51308, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles BUILDS/MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
+,{ "pid":12345, "tid":11, "ts":1761450388838657, "dur":3057, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
+,{ "pid":12345, "tid":11, "ts":1761450388841761, "dur":7849, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.PhysicsModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1761450388849652, "dur":6032, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.DSPGraphModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1761450388855727, "dur":9159, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.AndroidJNIModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1761450388870393, "dur":284, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1761450388864997, "dur":5688, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Resources/unity_builtin_extra" }}
+,{ "pid":12345, "tid":11, "ts":1761450388870722, "dur":998435, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1761450388779888, "dur":3194, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1761450388783082, "dur":3371, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1761450388786518, "dur":16929, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\4.5\\web.config" }}
+,{ "pid":12345, "tid":12, "ts":1761450388786454, "dur":16995, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles BUILDS/MonoBleedingEdge/etc/mono/4.5/web.config" }}
+,{ "pid":12345, "tid":12, "ts":1761450388803462, "dur":1030, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/MonoBleedingEdge/etc/mono/4.5/web.config" }}
+,{ "pid":12345, "tid":12, "ts":1761450388804522, "dur":2325, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.dll" }}
+,{ "pid":12345, "tid":12, "ts":1761450388804521, "dur":2327, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles BUILDS/mi proyecto_Data/Managed/System.dll" }}
+,{ "pid":12345, "tid":12, "ts":1761450388806860, "dur":5726, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/System.dll" }}
+,{ "pid":12345, "tid":12, "ts":1761450388812751, "dur":7742, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/System.Drawing.dll" }}
+,{ "pid":12345, "tid":12, "ts":1761450388820551, "dur":4704, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":12, "ts":1761450388825341, "dur":6317, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.VRModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1761450388831710, "dur":6980, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1761450388838793, "dur":6214, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.SubstanceModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1761450388845059, "dur":5872, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.JSONSerializeModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1761450388850972, "dur":8882, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.CoreModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1761450388859899, "dur":3648, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/sharedassets0.resource" }}
+,{ "pid":12345, "tid":12, "ts":1761450388870391, "dur":68, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1761450388863587, "dur":6881, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/ScriptingAssemblies.json" }}
+,{ "pid":12345, "tid":12, "ts":1761450388870564, "dur":8046, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/globalgamemanagers" }}
+,{ "pid":12345, "tid":12, "ts":1761450388878648, "dur":990542, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1761450388779919, "dur":3172, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1761450388783092, "dur":3350, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1761450388789202, "dur":583, "ph":"X", "name": "WriteText",  "args": { "detail":"Library/Bee/artifacts/WinPlayerBuildProgram/Data/app.info" }}
+,{ "pid":12345, "tid":13, "ts":1761450388790518, "dur":2637, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/app.info" }}
+,{ "pid":12345, "tid":13, "ts":1761450388793162, "dur":15252, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\2.0\\web.config" }}
+,{ "pid":12345, "tid":13, "ts":1761450388793159, "dur":15259, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles BUILDS/MonoBleedingEdge/etc/mono/2.0/web.config" }}
+,{ "pid":12345, "tid":13, "ts":1761450388808437, "dur":1476, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/MonoBleedingEdge/etc/mono/2.0/web.config" }}
+,{ "pid":12345, "tid":13, "ts":1761450388810115, "dur":4341, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/System.Net.Http.dll" }}
+,{ "pid":12345, "tid":13, "ts":1761450388814623, "dur":9016, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/System.Configuration.dll" }}
+,{ "pid":12345, "tid":13, "ts":1761450388823750, "dur":5849, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.XRModule.dll" }}
+,{ "pid":12345, "tid":13, "ts":1761450388829688, "dur":5421, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.UnityTestProtocolModule.dll" }}
+,{ "pid":12345, "tid":13, "ts":1761450388835159, "dur":6517, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll" }}
+,{ "pid":12345, "tid":13, "ts":1761450388841722, "dur":4513, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.ProfilerModule.dll" }}
+,{ "pid":12345, "tid":13, "ts":1761450388846273, "dur":7010, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.InputLegacyModule.dll" }}
+,{ "pid":12345, "tid":13, "ts":1761450388853324, "dur":5436, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.ClusterInputModule.dll" }}
+,{ "pid":12345, "tid":13, "ts":1761450388858819, "dur":7006, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/sharedassets1.assets" }}
+,{ "pid":12345, "tid":13, "ts":1761450388865926, "dur":7378, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/resources.assets" }}
+,{ "pid":12345, "tid":13, "ts":1761450388873352, "dur":995925, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1761450388779949, "dur":3152, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1761450388783102, "dur":3354, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1761450388786521, "dur":15867, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\4.5\\machine.config" }}
+,{ "pid":12345, "tid":14, "ts":1761450388786457, "dur":15934, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles BUILDS/MonoBleedingEdge/etc/mono/4.5/machine.config" }}
+,{ "pid":12345, "tid":14, "ts":1761450388802406, "dur":1295, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/MonoBleedingEdge/etc/mono/4.5/machine.config" }}
+,{ "pid":12345, "tid":14, "ts":1761450388803738, "dur":228, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles BUILDS/mi proyecto_Data/Resources/unity default resources" }}
+,{ "pid":12345, "tid":14, "ts":1761450388804619, "dur":4559, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Resources/unity default resources" }}
+,{ "pid":12345, "tid":14, "ts":1761450388809239, "dur":2832, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/System.Numerics.dll" }}
+,{ "pid":12345, "tid":14, "ts":1761450388812122, "dur":3992, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/System.IO.Compression.FileSystem.dll" }}
+,{ "pid":12345, "tid":14, "ts":1761450388816190, "dur":8016, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/Mono.Security.dll" }}
+,{ "pid":12345, "tid":14, "ts":1761450388824298, "dur":6042, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.VideoModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1761450388830397, "dur":6736, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.UnityAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1761450388837182, "dur":5850, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.SubsystemsModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1761450388843080, "dur":9337, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.ParticleSystemModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1761450388852553, "dur":5710, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.ContentLoadModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1761450388858330, "dur":7281, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/sharedassets1.resource" }}
+,{ "pid":12345, "tid":14, "ts":1761450388865648, "dur":12404, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/resources.assets.resS" }}
+,{ "pid":12345, "tid":14, "ts":1761450388878084, "dur":991123, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1761450388779984, "dur":3125, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1761450388783110, "dur":3352, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1761450388786463, "dur":630, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles BUILDS/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":15, "ts":1761450388802577, "dur":1422, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":15, "ts":1761450388804039, "dur":8215, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\mscorlib.dll" }}
+,{ "pid":12345, "tid":15, "ts":1761450388804037, "dur":8220, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles BUILDS/mi proyecto_Data/Managed/mscorlib.dll" }}
+,{ "pid":12345, "tid":15, "ts":1761450388812303, "dur":9654, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/mscorlib.dll" }}
+,{ "pid":12345, "tid":15, "ts":1761450388822013, "dur":5856, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.dll" }}
+,{ "pid":12345, "tid":15, "ts":1761450388827978, "dur":5971, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1761450388834125, "dur":7296, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1761450388841471, "dur":4829, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1761450388846339, "dur":7977, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.ImageConversionModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1761450388854366, "dur":13798, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.AudioModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1761450388868236, "dur":9741, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/level1" }}
+,{ "pid":12345, "tid":15, "ts":1761450388878165, "dur":991033, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1761450388780020, "dur":3098, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1761450388783118, "dur":3356, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1761450388786506, "dur":16853, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\4.0\\machine.config" }}
+,{ "pid":12345, "tid":16, "ts":1761450388786481, "dur":16880, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles BUILDS/MonoBleedingEdge/etc/mono/4.0/machine.config" }}
+,{ "pid":12345, "tid":16, "ts":1761450388803469, "dur":2002, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/MonoBleedingEdge/etc/mono/4.0/machine.config" }}
+,{ "pid":12345, "tid":16, "ts":1761450388805504, "dur":180, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Xml.Linq.dll" }}
+,{ "pid":12345, "tid":16, "ts":1761450388805503, "dur":183, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles BUILDS/mi proyecto_Data/Managed/System.Xml.Linq.dll" }}
+,{ "pid":12345, "tid":16, "ts":1761450388806004, "dur":1215, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/System.Xml.Linq.dll" }}
+,{ "pid":12345, "tid":16, "ts":1761450388807251, "dur":290, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f2\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.ServiceModel.Internals.dll" }}
+,{ "pid":12345, "tid":16, "ts":1761450388807250, "dur":292, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles BUILDS/mi proyecto_Data/Managed/System.ServiceModel.Internals.dll" }}
+,{ "pid":12345, "tid":16, "ts":1761450388807552, "dur":1604, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/System.ServiceModel.Internals.dll" }}
+,{ "pid":12345, "tid":16, "ts":1761450388809207, "dur":4716, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/System.Runtime.Serialization.dll" }}
+,{ "pid":12345, "tid":16, "ts":1761450388814045, "dur":7258, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/System.Data.DataSetExtensions.dll" }}
+,{ "pid":12345, "tid":16, "ts":1761450388826248, "dur":139, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1761450388821343, "dur":5053, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":16, "ts":1761450388826454, "dur":6432, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1761450388832933, "dur":6015, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.TextRenderingModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1761450388838987, "dur":5313, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.StreamingModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1761450388844347, "dur":5934, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.LocalizationModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1761450388850326, "dur":8359, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/Managed/UnityEngine.CrashReportingModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1761450388858735, "dur":2624, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/sharedassets1.assets.resS" }}
+,{ "pid":12345, "tid":16, "ts":1761450388861401, "dur":8121, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/sharedassets0.assets.resS" }}
+,{ "pid":12345, "tid":16, "ts":1761450388869585, "dur":6488, "ph":"X", "name": "CopyFiles",  "args": { "detail":"BUILDS/mi proyecto_Data/globalgamemanagers.assets.resS" }}
+,{ "pid":12345, "tid":16, "ts":1761450388876105, "dur":993150, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1761450389873443, "dur":952, "ph":"X", "name": "ProfilerWriteOutput" }
+,
